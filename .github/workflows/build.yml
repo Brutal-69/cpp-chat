@@ -7,3 +7,4 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ilammy/msvc-dev-cmd@v1
       - run: cl /std:c++17 /EHsc /W4 chat.cpp ws2_32.lib
+      - run: powershell -NoProfile -ExecutionPolicy Bypass -File .\test-chat.ps1

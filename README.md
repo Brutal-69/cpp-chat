@@ -7,6 +7,8 @@ Windows (MSVC Developer Command Prompt): `cl /std:c++17 /EHsc /W4 chat.cpp ws2_3
 
 Run `chat.exe server 5050`, then in other terminals run `chat.exe client 127.0.0.1 5050`. Enter `/quit` to leave. The host firewall may prompt if using a LAN address.
 
+Run the two-client integration checks with `powershell -NoProfile -ExecutionPolicy Bypass -File .\test-chat.ps1`. The checks cover connection welcomes, join notices, message broadcasts, renaming, and disconnect notices.
+
 ## Sample output
 ```text
 [server] listening on port 5050

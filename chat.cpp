@@ -93,7 +93,7 @@ int run_client(const char* host, unsigned short port) {
 
 int main(int argc, char** argv) {
     try {
-        Winsock();
+        Winsock winsock;
         if (argc >= 3 && std::string(argv[1]) == "server") return run_server(static_cast<unsigned short>(std::stoi(argv[2])));
         if (argc >= 4 && std::string(argv[1]) == "client") return run_client(argv[2], static_cast<unsigned short>(std::stoi(argv[3])));
         std::cerr << "Usage: chat.exe server PORT | chat.exe client HOST PORT\n"; return 2;
