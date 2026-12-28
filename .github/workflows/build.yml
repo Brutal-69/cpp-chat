@@ -1,0 +1,9 @@
+name: Windows C++ build
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1
+      - run: cl /std:c++17 /EHsc /W4 chat.cpp ws2_32.lib
